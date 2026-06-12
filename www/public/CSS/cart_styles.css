@@ -1,0 +1,151 @@
+/*Money Container Styles*/
+.money-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f7f7f7;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    margin-top: 1em;
+    margin-bottom: 20px;
+}
+
+/*User Money Text*/
+.user-money p {
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+    margin: 0;
+}
+
+/*Adding Money Form Styles*/
+.adding-money form {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.adding-money label {
+    font-size: 16px;
+    color: #333;
+}
+
+.adding-money input[type="number"] {
+    width: 100px;
+    padding: 6px 8px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+}
+
+.adding-money button {
+    padding: 8px 16px;
+    font-size: 16px;
+    color: #fff;
+    background-color: #b25344;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.adding-money button:hover {
+    background-color: #823d2d;
+}
+
+/*PAYMENT SECTION*/
+/*Payment Container Styles*/
+.payment-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f7f7f7;  /* Light background */
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1), 0 2px 5px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;  /* Space below the container */
+}
+
+/*Payment Quantity Text Styles*/
+.payment-quantity p {
+    font-size: 20px;
+    font-weight: bold;
+    color: #333;
+    margin: 0;
+    margin-right: 3em;
+}
+
+/*Payment Button STYLES*/
+.payment-button button {
+    padding: 8px 16px;
+    font-size: 16px;
+    color: #fff;
+    background-color: #a55748;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.payment-button button:hover {
+    background-color: #823d2d;
+}
+
+/*CART ITEMS STYLES*/
+/*Cart Container*/
+.cart-container {
+    width: 90%;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/*Cart Items List*/
+.cart-items {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/*Individual Cart Item Style*/
+.cart-item {
+    padding: 15px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cart-item button {
+    background-color: #a55748;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.cart-item button:hover {
+    background-color: #922f1e;
+}
+
+
+/*RESPONSIVE STYLES*/
+@media (max-width: 600px) {
+    .cart-container {
+        width: 95%;
+        padding: 15px;
+    }
+
+    .cart-item {
+        flex-direction: column;
+        text-align: center;
+    }
+}

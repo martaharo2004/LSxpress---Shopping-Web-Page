@@ -1,0 +1,236 @@
+/*Header container styles*/
+.searching-container {
+    position: fixed;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    flex-wrap: wrap;
+    padding: 20px;
+    background-color: #ddd9d6;
+}
+
+/*Styles for the searchbar*/
+.search-form {
+    flex-grow: 1;
+}
+
+.search-bar {
+    flex-grow: 1;
+    width: 600px;
+    padding: 8px 12px 8px 40px;
+    font-size: 1rem;
+    color: #333;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background-color: #ffffff;
+    background: #fff url('../Assets/magnifying-glass-solid.png') no-repeat 10px center;
+    background-size: 20px 20px;
+    box-sizing: border-box;
+    outline: none;
+
+}
+
+.search-bar::placeholder {
+    color: #999;
+}
+
+/*Drop button styles*/
+.dropdown {
+    position: relative;
+    display: inline-block;
+    font-family: sans-serif;
+}
+
+.dropbtn {
+    background-color: #e5ad63;
+    color: #fff;
+    padding: 10px 16px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.arrow {
+    margin-left: 6px;
+    font-size: 14px;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    min-width: 160px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    border-radius: 4px;
+    padding: 8px 0;
+    z-index: 1;
+}
+
+.dropdown-header {
+    font-weight: bold;
+    padding: 8px 16px;
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 4px;
+}
+
+.dropdown-content a {
+    display: block;
+    padding: 8px 16px;
+    text-decoration: none;
+    color: #333;
+}
+
+.dropdown-content a:hover {
+    background-color: #f1f1f1;
+}
+
+.show {
+    display: block;
+}
+
+/*Cart button styles*/
+.cart-button {
+    width: 60px;
+    height: 60px;
+    border: none;
+    border-radius: 12px;
+    background-color: #C14D3F;
+    position: relative;
+    cursor: pointer;
+    overflow: hidden;
+    padding: 10px;
+}
+
+.cart-button:hover {
+    background-color: #8c3828;
+}
+
+.cart-icon {
+    width: 100%;
+    display: block;
+    margin: 0 auto;
+    padding-top: 5%;
+}
+
+/*STYLES FOR CARD LIST OF PRODUCTS*/
+/*Container for all product cards*/
+.product-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+/*Product card styling*/
+.product-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 300px;
+    min-height: 500px;
+    padding: 20px;
+    margin: 10px;
+    border: 1px solid #ddd;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/*Product image*/
+.product-image {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+    margin-bottom: 1em;
+}
+
+/*Container for product text content*/
+.product-content {
+    flex: 1;
+    margin-bottom: 1rem;
+}
+
+/*Product name*/
+.product-name {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+/*Brand and category information*/
+.product-meta {
+    font-size: 0.9rem;
+    color: #777;
+    margin-bottom: 8px;
+}
+
+/*Product description*/
+.product-description {
+    font-size: 0.95rem;
+    color: #555;
+    margin-bottom: 12px;
+    flex-grow: 1;
+}
+
+/*Product price*/
+.product-price {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 12px;
+}
+
+/*"Add to cart" button*/
+.add-to-cart {
+    background-color: #c14d3f;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    padding: 10px 16px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: opacity 0.3s ease;
+}
+
+.add-to-cart:hover {
+    opacity: 0.9;
+}
+
+/*RESPONSIVE STYLES*/
+@media (max-width: 768px) {
+    .search-bar {
+        width: 80%;
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+    .dropbtn {
+        padding: 8px 12px;
+        font-size: 14px;
+    }
+    .cart-button {
+        width: 50px;
+        height: 50px;
+        padding: 8px;
+    }
+}
+
+@media (max-width: 480px) {
+    .search-bar {
+        width: 100%;
+        padding: 10px 15px;
+        font-size: 14px;
+    }
+    .dropbtn {
+        padding: 8px 10px;
+        font-size: 12px;
+    }
+    .cart-button {
+        width: 45px;
+        height: 45px;
+        padding: 5px;
+    }
+}

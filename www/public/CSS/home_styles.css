@@ -1,0 +1,63 @@
+/*Typography styles*/
+h1 {
+    margin: 20px;
+    font-size: 2.5rem;
+    text-align: center;
+}
+
+.content {
+    padding: 2rem;
+}
+
+/*Main container styles*/
+.all-container {
+    background-color: #dbd7d4;
+    padding: 20px;
+    margin: 70px auto;
+    max-width: 800px;
+    text-align: center;
+    border-radius: 8px;
+    color: #232323;
+}
+
+/*Button styles*/
+.button-container {
+    display: flex;
+    justify-content: center;
+    font-size: 1.2rem;
+    padding: 15px 30px;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+button {
+    background-color: #c14f3c;
+    border: none;
+    padding: 10px 20px;
+    margin: 10px;
+    color: #fff;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.button-container button {
+    font-size: 1.2rem;
+    padding: 15px 30px;
+}
+
+button:hover {
+    background-color: #983121;
+}
+
+/*Images styles*/
+.image-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image-container img {
+    display: block;
+    margin: 0 auto;
+}

@@ -1,0 +1,69 @@
+/*Empty cart container styles*/
+.empty-container {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    max-width: 90%;
+    width: 100%;
+    margin: 0 auto;
+}
+
+/*Empty cart image styles*/
+.empty-image-container {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: center;
+    width: 100%;
+    max-width: 70%;
+    margin: 0 auto 15px auto;
+}
+
+/*Empty cart message style*/
+.empty-phrase {
+    font-family: 'Roboto', sans-serif;
+    font-size: 1.2em;
+    color: #C62828;
+    background-color: #FFCDD2;
+    padding: 20px;
+    border: 2px solid #E53935;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+/*Combined styles*/
+.empty-image-container,
+.empty-phrase {
+    flex: 1;
+    text-align: center;
+}
+
+
+.empty-phrase:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+/*RESPONSIVE STYLES*/
+@media (max-width: 768px) {
+    .empty-container {
+        flex-direction: column;
+    }
+
+    .empty-image-container,
+    .empty-phrase {
+        max-width: 100%;
+        flex: none;
+        margin-bottom: 15px;
+    }
+
+    .empty-phrase {
+        font-size: 1em;
+        padding: 15px;
+    }
+}

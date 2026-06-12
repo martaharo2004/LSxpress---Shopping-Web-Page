@@ -1,0 +1,113 @@
+/*Global styles for the page*/
+body {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    background-color: #ddd9d6;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/*Styles for form container*/
+form {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 400px;
+    box-sizing: border-box;
+    text-align: left;
+}
+
+
+/*Styles for input and the label lines*/
+label {
+    font-weight: bold;
+    margin-bottom: 5px;
+    display: block;
+}
+
+input[type="text"], input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0 15px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+
+/*Styles related to the error messages*/
+span {
+    color: #fff;
+    margin-top: 5px;
+    display: block;
+    border: 3px solid #8B0000;
+    font-weight: bold;
+    background-color: #FF4500;
+    padding: 5px;
+    border-radius: 4px;
+}
+
+
+/*Styles related to the submit button*/
+input[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background-color: #d1664f;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+input[type="submit"]:hover {
+    background-color: #a54f3d;
+}
+
+
+/*Styles related for the link to navigate to signin*/
+.signin-link {
+    margin-top: 15px;
+    text-align: center;
+}
+
+.signin-link a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.signin-link a:hover {
+    text-decoration: underline;
+}
+
+
+/*Styles related for the link to navigate to signup*/
+.signup-link {
+    margin-top: 15px;
+    text-align: center;
+}
+
+.signup-link a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.signup-link a:hover {
+    text-decoration: underline;
+}
+
+.button-container {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.button-container button {
+    display: inline-block;
+    margin: 10px;
+}
